@@ -1,0 +1,72 @@
+VOCES PARA ELEVENLABS — REELS 30 AL 36 (1 al 7 de diciembre)
+Genera UN audio por reel, con la voz latina de siempre. Pega solo el texto de cada reel.
+Guárdalos con estos nombres: voz-30.mp3, voz-31.mp3 ... voz-36.mp3
+Yo ajusto el video al ritmo de cada audio.
+
+==================== REEL 30 — Duelo BUSCARX (1 dic) ====================
+Él tarda cinco minutos. Tú... tres segundos.
+Él baja fila por fila, buscando a Laura Gómez...
+La encuentra, copia el sueldo... y se equivoca de fila.
+Tú haces esto.
+Escribes BUSCARX: el nombre, la columna de nombres y la columna de sueldos.
+Enter. Listo.
+Y si cambias el nombre, el sueldo cambia solo.
+Esto y mucho más lo aprendes en el curso Excel desde cero. Comenta EXCEL y te mando el link.
+
+==================== REEL 31 — 5 trucos con el mouse (2 dic) ====================
+Cinco trucos con el mouse en Excel. ¿Cuál no sabías?
+Uno: doble clic en la esquinita de la celda, y la fórmula baja sola hasta el final.
+Dos: doble clic en el borde de la columna, y se ajusta al texto.
+Tres: Shift, y arrastras la columna para moverla sin borrar nada.
+Cuatro: Control y la ruedita, para hacer zoom.
+Cinco: arrastras la esquinita con clic derecho, y eliges días de la semana. Solo días hábiles.
+Comenta EXCEL y el número que no sabías, y te mando el curso completo.
+
+==================== REEL 32 — Mi jefe me pidió (3 dic) ====================
+Mi jefe me dejó esto en el escritorio... y lo quiere en Excel hoy.
+Son doscientas filas. A mano me iba a tomar toda la tarde.
+Pero Excel... lee fotos.
+Le tomas una foto a la hoja, vas a Datos, Desde imagen, y eliges la foto.
+Excel la convierte en tabla. Revisas los datos y le das Insertar.
+Dos minutos. Y el jefe cree que me quedé toda la tarde.
+Si quieres trabajar así, comenta EXCEL y te mando el curso Excel desde cero.
+
+==================== REEL 33 — 6 atajos para moverte (4 dic) ====================
+Seis atajos para moverte en tablas gigantes. Guárdalo.
+Uno: Control y flecha abajo. Saltas a la última fila al instante.
+Dos: Control e Inicio. Vuelves al principio.
+Tres: Control y Fin. Te lleva a la última celda con datos.
+Cuatro: Control y Avanzar página. Pasas a la siguiente hoja.
+Cinco: Control e I. Escribes la celda y llegas directo.
+Seis: ¿te perdiste? Control y Retroceso, y vuelves a tu celda.
+Comenta EXCEL y te mando el curso completo.
+
+==================== REEL 34 — Principiante vs experto: gráfico (5 dic) ====================
+El principiante haciendo un gráfico en Excel...
+Insertar, gráficos... este no... este tampoco...
+Moverlo, agrandarlo... ¿y los colores?
+Ahora... el experto.
+Selecciona la tabla y presiona Alt más F1.
+Gráfico listo.
+Y con F11 lo manda a una hoja nueva.
+Y si cambias un número, el gráfico se actualiza solo.
+¿Tú cuál eres? Comenta EXCEL y pasa a experto con el curso Excel desde cero.
+
+==================== REEL 35 — Facturas vencidas (6 dic) ====================
+Él pinta de rojo las facturas vencidas, una por una. Tú... con una regla.
+Celda, balde de pintura, rojo... la siguiente... y mañana le toca volver a hacerlo.
+Tú haces esto.
+Seleccionas las fechas, Inicio, Formato condicional, Reglas para resaltar celdas, Es menor que...
+Escribes igual HOY, abres y cierras paréntesis, y eliges rojo.
+Todo lo vencido se pinta solo.
+Y mañana se actualiza sin tocar nada.
+Comenta EXCEL y te mando el curso Excel desde cero.
+
+==================== REEL 36 — 5 trucos para limpiar una tabla (7 dic) ====================
+Cinco trucos para limpiar una tabla desordenada en segundos.
+Uno: Control L. Cambias Bta por Bogotá en toda la hoja.
+Dos: F5, Especial, Celdas en blanco. Y borras todas las filas vacías.
+Tres: Datos, Quitar duplicados. Adiós a los repetidos.
+Cuatro: Texto en columnas. Separas nombre y apellido en un clic.
+Cinco: Inicio, Borrar, Borrar formatos. Chao colores raros.
+Comenta EXCEL y te mando el curso completo.
