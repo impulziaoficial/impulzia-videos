@@ -1,0 +1,41 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1080px;overflow:hidden;background:#F6F1E7;
+ background-image:linear-gradient(#e6dece 3px,transparent 3px),linear-gradient(90deg,#e6dece 3px,transparent 3px);
+ background-size:60px 60px;background-position:-2px -2px;display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif}
+.row{display:flex;align-items:flex-end;position:relative;margin-top:30px;padding-left:150px}
+.word{font:700 158px/1 Poppins;letter-spacing:-5px;color:#1b1b1b;display:flex;align-items:flex-end;position:relative}
+.I{color:#1E8E4F;position:relative;display:inline-block}
+.stick{position:absolute;left:-142px;bottom:-6px;width:170px;height:250px;overflow:visible}
+.icon{width:74px;height:74px;margin-left:16px;margin-bottom:14px;flex:none}
+.under{position:absolute;left:150px;right:0;bottom:-34px;height:14px;border-radius:7px;background:#1E8E4F;opacity:.9}
+</style></head><body>
+<div class="row">
+ <div class="word"><span class="I" id="I">I<svg class="stick" viewBox="0 0 170 250" fill="none" stroke="#1b1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+   <!-- cabeza -->
+   <circle cx="62" cy="58" r="30" fill="#fff"/>
+   <path d="M51 54h.1M73 54h.1" stroke-width="11"/>
+   <path d="M49 68q13 13 26 0" stroke-width="6"/>
+   <!-- cuerpo -->
+   <path d="M62 88v84"/>
+   <!-- piernas -->
+   <path d="M62 172l-28 66M62 172l26 66"/>
+   <!-- brazo izquierdo saludando -->
+   <path d="M62 112l-34 -30l-10 -34"/>
+   <!-- brazo derecho abrazando la I -->
+   <path d="M62 112q46 4 84 28"/>
+   <path d="M146 140q14 6 30 -2" stroke-width="10"/>
+   <circle cx="178" cy="137" r="7" fill="#1b1b1b" stroke="none"/>
+ </svg></span><span>mpulzia</span></div>
+ <!-- ícono genérico de hoja de cálculo (no es el logo oficial de Excel) -->
+ <svg class="icon" viewBox="0 0 74 74">
+  <rect x="3" y="3" width="68" height="68" rx="14" fill="#1E8E4F"/>
+  <rect x="15" y="17" width="44" height="40" rx="4" fill="#fff"/>
+  <path d="M15 30h44M15 43h44M30 17v40M44 17v40" stroke="#1E8E4F" stroke-width="3.5"/>
+  <rect x="44" y="43" width="15" height="14" fill="#bfe8cf"/>
+ </svg>
+ <div class="under"></div>
+</div>
+</body></html>
